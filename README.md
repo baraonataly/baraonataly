@@ -42,7 +42,7 @@ Criei do zero o catálogo de produtos da SmartLy, em produção e adotado pela e
 - Download de manuais
 - Feito com **React**, **TypeScript** e **styled-components**
 
-📂 **Código (versão sem menções à empresa):** [github.com/baraonataly/NOME-DO-REPOSITORIO](https://github.com/baraonataly/NOME-DO-REPOSITORIO)
+📂 **Código (versão sem menções à empresa):** [github.com/baraonataly/catalogo-iot](https://github.com/baraonataly/catalogo-iot)
 
 ### Painel de suporte interno (em desenvolvimento)
 
