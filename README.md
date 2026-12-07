@@ -105,17 +105,4 @@ Implementei funcionalidades e regras de funcionamento de dispositivos no app usa
 | 🎨 **Design**          | Do Figma ao código, com tema claro/escuro e layout responsivo    |
 | 🤝 **Colaboração**     | Contratos de API com o time e feedback direto de usuários reais  |
 
----
 
-## Formação e idiomas
-
-- **Engenharia de Software** — Universidade Positivo · Bolsista ProUni · 2025 – 2028 (previsão)
-- **Técnico em Desenvolvimento de Sistemas** — CEEP Curitiba · 2022 – 2024
-- 🇧🇷 Português — nativo
-- 🇺🇸 Inglês — intermediário
-
----
-
-<p align="center">
-  📫 Vamos conversar? Me chama no <a href="https://www.linkedin.com/in/natalybarao">LinkedIn</a> ou por <a href="mailto:baraonataly@gmail.com">e-mail</a>!
-</p>
